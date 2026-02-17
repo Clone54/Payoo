@@ -7,7 +7,7 @@ document.getElementById("login-btn").addEventListener("click", function() {
 
     if(contactNumber === "01871528249" && pin === "528249") {
         alert("Login successful!");
-        window.location.href = "/home.html";
+        window.location.href = "./home.html";
     }
     else{
         alert("Login failed!");
